@@ -1,0 +1,21 @@
+event	host_city	year	host_country	section	artist	song		artist_country	running_order	total_points	rank	 rank_ordinal	qualified	winner
+
+verificação de nulos ok
+correção de dados ok
+linhas por edição ok
+contagem de vencedores ok
+contagem de classificações pra final por país ok
+quantidade de participações por artista
+soma de pontos por país
+
+gráficos
+ganhar a semi aumenta a chance de ganhar a final?
+qual país fez mais pontos na história?
+se a ordem influencia nos resultados
+artistas recorrentes performam melhor?
+
+anotações
+- os valores NaN de rank e rank_ordinal são de 2020, quando não houve festival;
+- total_points apresentava valores NaN para 2020 e para atos que não conseguiram pontos;
+- valores nulos em running_ordem também são de 2020. Nesse caso, dos finalistas;
+- valor nulo em song é de canção que desistiu em 2006.
