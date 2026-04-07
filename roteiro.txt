@@ -5,8 +5,10 @@ correção de dados ok
 linhas por edição ok
 contagem de vencedores ok
 contagem de classificações pra final por país ok
-quantidade de participações por artista
-soma de pontos por país
+quantidade de participações por artista ok
+soma de pontos por país ok
+ordenação dos países de acordo com seu debut
+ordenação dos países de acordo com sua última participação
 
 gráficos
 ganhar a semi aumenta a chance de ganhar a final?
